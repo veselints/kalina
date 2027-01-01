@@ -436,7 +436,7 @@
       available: true
     },{
       name: 'Seasons Of A Tree',
-      url: 'works/watercolor/SeasonsOfATree.JPG',
+      url: 'works/watercolor/SeasonsOfATree.jpg',
       technique: 'Watercolor',
       year: 2017,
       category: 'watercolor',
