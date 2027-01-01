@@ -659,7 +659,7 @@
         size: '13.5x17cm',
         id: '74',
         available: true
-      },{
+    },{
         name: "Spring",
         url: 'works/exlibris/Spring_2023.jpg',
         technique: 'Ex libris C3C5',
@@ -668,7 +668,7 @@
         size: '13.5x17cm',
         id: '75',
         available: true
-      },{
+    },{
         name: "Time Traveler",
         url: 'works/exlibris/TimeTraveler.jpg',
         technique: 'Ex libris C3C5',
@@ -677,7 +677,7 @@
         size: '14x13.5cm',
         id: '76',
         available: true
-      },{
+    },{
         name: "Summer Afternoon",
         url: 'works/exlibris/Summer_Afternoon.jpg',
         technique: 'Ex libris C3C5',
@@ -686,7 +686,7 @@
         size: '13.5x17cm',
         id: '77',
         available: true
-      },{
+    },{
         name: "Winter",
         url: 'works/exlibris/Winter_2023.jpg',
         technique: 'Ex libris C3C5',
@@ -695,7 +695,7 @@
         size: '13.5x17cm',
         id: '78',
         available: true
-      },{
+    },{
         name: "Landscape I",
         url: 'works/exlibris/Landscape_I.jpg',
         technique: 'Ex libris C3C5',
@@ -704,7 +704,7 @@
         size: '12x12cm',
         id: '79',
         available: true
-      },{
+    },{
         name: "Landscape II",
         url: 'works/exlibris/Landscape_II.jpg',
         technique: 'Ex libris C3C5',
@@ -713,7 +713,7 @@
         size: '12x12cm',
         id: '80',
         available: true
-      },{
+    },{
         name: "Bacchae",
         url: 'works/exlibris/Bacchae.jpg',
         technique: 'Ex libris C3C5',
@@ -721,8 +721,89 @@
         category: 'exlibris',
         size: '13.5x17cm',
         id: '81',
+        available: false
+    },{
+        name: 'Abduction of Europa',
+        url: 'works/watercolor/AbductionOfEuropa.jpg',
+        technique: 'Watercolor',
+        year: 2024,
+        category: 'watercolor',
+        size: '50x70cm',
+        id: '82',
         available: true
-      }];
+    },{
+        name: 'Balchik',
+        url: 'works/watercolor/Balchik.jpg',
+        technique: 'Watercolor',
+        year: 2025,
+        category: 'watercolor',
+        size: '5x94cm',
+        id: '83',
+        available: true
+    },{
+        name: 'Balchik Palace',
+        url: 'works/watercolor/BalchikPalace.jpg',
+        technique: 'Watercolor',
+        year: 2022,
+        category: 'watercolor',
+        size: '50x70cm',
+        id: '84',
+        available: true
+    },{
+        name: 'Earth',
+        url: 'works/watercolor/Earth.jpg',
+        technique: 'Watercolor',
+        year: 2024,
+        category: 'watercolor',
+        size: '52x73cm',
+        id: '85',
+        available: true
+    },{
+        name: 'Fire',
+        url: 'works/watercolor/Fire.jpg',
+        technique: 'Watercolor',
+        year: 2024,
+        category: 'watercolor',
+        size: '52x73cm',
+        id: '86',
+        available: true
+    },{
+        name: 'Medea',
+        url: 'works/watercolor/Medea.jpg',
+        technique: 'Watercolor',
+        year: 2023,
+        category: 'watercolor',
+        size: '35x5cm',
+        id: '87',
+        available: true
+    },{
+        name: 'Summer Mood',
+        url: 'works/watercolor/SummerMood.jpg',
+        technique: 'Watercolor',
+        year: 2022,
+        category: 'watercolor',
+        size: '50x62cm',
+        id: '88',
+        available: true
+    },{
+        name: 'Water',
+        url: 'works/watercolor/Water.jpg',
+        technique: 'Watercolor',
+        year: 2024,
+        category: 'watercolor',
+        size: '52x73cm',
+        id: '89',
+        available: true
+    },{
+        name: 'Wind',
+        url: 'works/watercolor/Wind.jpg',
+        technique: 'Watercolor',
+        year: 2024,
+        category: 'watercolor',
+        size: '52x73cm',
+        id: '90',
+        available: true
+    }];
 
     function getCurrentWork() {
       var fromYear = (new Date().getFullYear()) - 4;
